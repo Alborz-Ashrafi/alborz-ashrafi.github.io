@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://alborzashrafi.com/sitemap.xml
