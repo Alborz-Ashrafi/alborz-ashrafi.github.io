@@ -168,3 +168,22 @@ html[lang=fa] figcaption{font:600 32px Vazirmatn}
  .hero .actions{gap:12px 18px}
 }
 
+
+.craft{padding:0;margin-top:clamp(44px,5vw,84px)}
+.craft-grid{border-top:1px solid var(--rule);padding-top:clamp(36px,4vw,70px);display:grid;grid-template-columns:39% 54%;justify-content:space-between}
+.craft h2{font-size:clamp(38px,4.35vw,64px)}
+.craft em{color:var(--accent)}
+.craft p,.bio details p{line-height:1.75;max-width:62ch}
+.craft h2+p{margin-top:22px;max-width:39ch}
+.choices details{border-bottom:1px solid var(--rule)}
+.choices summary,.bio summary{font-weight:750;gap:20px;line-height:1.5;padding-block:16px}
+.choices summary{font-size:clamp(17px,1.36vw,21px)}
+.choices details:first-child summary{padding-top:4px}
+.choices p{padding:0 6% 22px 0}
+[dir=rtl] .choices p{padding:0 0 22px 6%}
+.bio details{padding-top:0;margin-top:14px}
+.bio details p{margin:0 0 18px}
+#work details p a{text-decoration:underline;text-underline-offset:4px;color:var(--accent)}
+.choices summary span,.bio summary span{color:var(--accent)}
+@media(max-width:850px){.craft-grid{display:block}.craft h2+p{max-width:62ch;margin-bottom:24px}.choices summary{padding-block:17px}}
+main details[open] > summary{margin-bottom:14px}main details > summary:focus-visible{outline-offset:3px}
